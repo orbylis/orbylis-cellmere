@@ -1,5 +1,5 @@
 /*
- * Copyright 2026 Oculus Desktop Project
+ * Copyright 2026 Orbylis Desktop Project
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 
@@ -168,7 +168,7 @@ public class Cellmere.SheetView : Gtk.Widget, Gtk.Scrollable {
     private HashTable<string, Json.Array> charts = new HashTable<string, Json.Array> (str_hash, str_equal);
     private HashTable<string, int64?> chart_ages = new HashTable<string, int64?> (str_hash, str_equal);
     /** Render nodes of charts and sparklines, kept between frames: a scroll or zoom only moves them. */
-    private OculusCraft.NodeCache nodes = new OculusCraft.NodeCache (256);
+    private OrbylisCraft.NodeCache nodes = new OrbylisCraft.NodeCache (256);
     /** How many chart and sparkline render nodes are retained (for tests). */
     public uint cached_nodes {
         get { return nodes.count; }
@@ -250,7 +250,7 @@ public class Cellmere.SheetView : Gtk.Widget, Gtk.Scrollable {
             return true;
         });
         add_controller (chords);
-        OculusCraft.Style.add_context_menu_keys (this, show_context_menu_at_selection);
+        OrbylisCraft.Style.add_context_menu_keys (this, show_context_menu_at_selection);
 
         var keys = new Gtk.EventControllerKey ();
         keys.set_im_context (input);

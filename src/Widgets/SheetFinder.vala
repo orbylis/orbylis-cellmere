@@ -1,11 +1,11 @@
 /*
- * Copyright 2026 Oculus Desktop Project
+ * Copyright 2026 Orbylis Desktop Project
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 
 // What the shared find bar searches in Cellmere: the current sheet. The engine lists the matching
 // cells; the bar's place among them, going back and whole words are worked out here.
-public class Cellmere.SheetFinder : Object, OculusCraft.FindProvider {
+public class Cellmere.SheetFinder : Object, OrbylisCraft.FindProvider {
     private unowned SheetView sheet;
 
     private class Hit {
@@ -22,7 +22,7 @@ public class Cellmere.SheetFinder : Object, OculusCraft.FindProvider {
     public bool has_options { get { return true; } }
     public bool has_previous { get { return true; } }
 
-    private static Regex? pattern (string text, OculusCraft.FindOptions options) {
+    private static Regex? pattern (string text, OrbylisCraft.FindOptions options) {
         var source = Regex.escape_string (text);
         if (options.whole_word) {
             source = "(?<!\\w)" + source + "(?!\\w)";
@@ -35,7 +35,7 @@ public class Cellmere.SheetFinder : Object, OculusCraft.FindProvider {
     }
 
     // The matching cells in reading order.
-    private async Hit[] hits (string text, OculusCraft.FindOptions options) {
+    private async Hit[] hits (string text, OrbylisCraft.FindOptions options) {
         Hit[] found = {};
         var b = new Json.Builder ();
         b.begin_object ().set_member_name ("what").add_string_value (text);
@@ -79,7 +79,7 @@ public class Cellmere.SheetFinder : Object, OculusCraft.FindProvider {
         yield sheet.run ("selection.set", "{\"range\":\"%s\"}".printf (cell));
     }
 
-    public async string? find_match (string text, OculusCraft.FindOptions options, bool forward) {
+    public async string? find_match (string text, OrbylisCraft.FindOptions options, bool forward) {
         var found = yield hits (text, options);
         if (found.length == 0) {
             return _("No matches");
@@ -126,7 +126,7 @@ public class Cellmere.SheetFinder : Object, OculusCraft.FindProvider {
                              || !result.value.get_object ().has_member ("invalid"));
     }
 
-    public async string? replace_match (string text, string with, OculusCraft.FindOptions options, bool all) {
+    public async string? replace_match (string text, string with, OrbylisCraft.FindOptions options, bool all) {
         var regex = pattern (text, options);
         if (regex == null) {
             return null;

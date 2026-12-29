@@ -1,10 +1,10 @@
 /*
- * Copyright 2026 Oculus Desktop Project
+ * Copyright 2026 Orbylis Desktop Project
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 
 // Data › Remove Duplicates and Subtotal, on the selected cells.
-using OculusCraft;
+using OrbylisCraft;
 
 namespace Cellmere.DataDialogs {
     private const string[] SUBTOTAL_FUNCTIONS = { "sum", "count", "average", "max", "min", "product" };

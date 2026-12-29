@@ -1,12 +1,12 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
-# This file is distributed under the same license as the com.oculusdesktop.cellmere package.
+# This file is distributed under the same license as the org.orbylis.cellmere package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: com.oculusdesktop.cellmere\n"
+"Project-Id-Version: org.orbylis.cellmere\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-17 22:47-0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
@@ -42,8 +42,8 @@ msgid "Tab-Separated Values (.tsv)"
 msgstr ""
 
 #: src/MainWindow.vala:48 src/MainWindow.vala:180 src/MainWindow.vala:1237
-#: data/com.oculusdesktop.cellmere.desktop.in:5
-#: data/com.oculusdesktop.cellmere.metainfo.xml.in:9
+#: data/org.orbylis.cellmere.desktop.in:5
+#: data/org.orbylis.cellmere.metainfo.xml.in:9
 msgid "Cellmere"
 msgstr ""
 
@@ -58,7 +58,7 @@ msgid ""
 msgstr ""
 
 #: src/MainWindow.vala:72 src/MainWindow.vala:185 src/MainWindow.vala:1191
-#: data/com.oculusdesktop.cellmere.desktop.in:22
+#: data/org.orbylis.cellmere.desktop.in:22
 msgid "New Spreadsheet"
 msgstr ""
 
@@ -218,7 +218,7 @@ msgstr ""
 
 #: src/MainWindow.vala:452 src/MainWindow.vala:1125 src/Widgets/FindBar.vala:23
 #: src/Widgets/FindBar.vala:24 src/Widgets/MacroBar.vala:240
-#: src/Widgets/MacroBar.vala:351 subprojects/oculus-craft/src/Dialogs.vala:122
+#: src/Widgets/MacroBar.vala:351 subprojects/orbylis-craft/src/Dialogs.vala:122
 msgid "Close"
 msgstr ""
 
@@ -233,7 +233,7 @@ msgstr ""
 #: src/MainWindow.vala:480 src/MainWindow.vala:745 src/MainWindow.vala:902
 #: src/MainWindow.vala:985 src/Widgets/MacroBar.vala:118
 #: src/Widgets/MacroBar.vala:374 src/Widgets/SheetTabs.vala:164
-#: subprojects/oculus-craft/src/Dialogs.vala:117
+#: subprojects/orbylis-craft/src/Dialogs.vala:117
 msgid "Cancel"
 msgstr ""
 
@@ -262,7 +262,7 @@ msgstr ""
 msgid "New from Template"
 msgstr ""
 
-#: src/MainWindow.vala:541 subprojects/oculus-craft/src/TemplateChooser.vala:78
+#: src/MainWindow.vala:541 subprojects/orbylis-craft/src/TemplateChooser.vala:78
 msgid "Create"
 msgstr ""
 
@@ -609,7 +609,7 @@ msgstr ""
 msgid "Replace All"
 msgstr ""
 
-#: src/Widgets/FormatBar.vala:40 subprojects/oculus-craft/src/WordArt.vala:182
+#: src/Widgets/FormatBar.vala:40 subprojects/orbylis-craft/src/WordArt.vala:182
 msgid "Insert"
 msgstr ""
 
@@ -697,7 +697,7 @@ msgstr ""
 msgid "Scientific"
 msgstr ""
 
-#: src/Widgets/FormatBar.vala:126 subprojects/oculus-craft/src/WordArt.vala:162
+#: src/Widgets/FormatBar.vala:126 subprojects/orbylis-craft/src/WordArt.vala:162
 msgid "Text"
 msgstr ""
 
@@ -961,7 +961,7 @@ msgstr ""
 msgid "Delete Sheet"
 msgstr ""
 
-#: src/Widgets/SheetView.vala:127 data/com.oculusdesktop.cellmere.desktop.in:6
+#: src/Widgets/SheetView.vala:127 data/org.orbylis.cellmere.desktop.in:6
 msgid "Spreadsheet"
 msgstr ""
 
@@ -1226,145 +1226,145 @@ msgstr ""
 msgid "Format WordArt"
 msgstr ""
 
-#: data/com.oculusdesktop.cellmere.desktop.in:7
-#: data/com.oculusdesktop.cellmere.metainfo.xml.in:10
+#: data/org.orbylis.cellmere.desktop.in:7
+#: data/org.orbylis.cellmere.metainfo.xml.in:10
 msgid "Work with spreadsheets"
 msgstr ""
 
-#: data/com.oculusdesktop.cellmere.desktop.in:9
+#: data/org.orbylis.cellmere.desktop.in:9
 msgid "spreadsheet;excel;xlsx;xlsm;csv;table;calculate;office;"
 msgstr ""
 
-#: data/com.oculusdesktop.cellmere.metainfo.xml.in:12
+#: data/org.orbylis.cellmere.metainfo.xml.in:12
 msgid ""
-"Cellmere is a spreadsheet for Oculus Desktop. Open a workbook, change it, "
+"Cellmere is a spreadsheet for Orbylis Desktop. Open a workbook, change it, "
 "calculate and save it again."
 msgstr ""
 
-#: data/com.oculusdesktop.cellmere.metainfo.xml.in:14
+#: data/org.orbylis.cellmere.metainfo.xml.in:14
 msgid "Opens and saves Excel workbooks (XLSX and XLSM), CSV and TSV"
 msgstr ""
 
-#: data/com.oculusdesktop.cellmere.metainfo.xml.in:15
+#: data/org.orbylis.cellmere.metainfo.xml.in:15
 msgid ""
 "Formulas with function suggestions, point-and-click references and autofill"
 msgstr ""
 
-#: data/com.oculusdesktop.cellmere.metainfo.xml.in:16
+#: data/org.orbylis.cellmere.metainfo.xml.in:16
 msgid "Fonts, colours, borders, merged cells, number formats and frozen panes"
 msgstr ""
 
-#: data/com.oculusdesktop.cellmere.metainfo.xml.in:17
+#: data/org.orbylis.cellmere.metainfo.xml.in:17
 msgid "Shows the charts and conditional formatting already in a workbook"
 msgstr ""
 
-#: data/com.oculusdesktop.cellmere.metainfo.xml.in:18
+#: data/org.orbylis.cellmere.metainfo.xml.in:18
 msgid ""
 "Runs many Excel macros once you allow it, without giving them access to your "
 "files or the network"
 msgstr ""
 
-#: data/com.oculusdesktop.cellmere.metainfo.xml.in:19
+#: data/org.orbylis.cellmere.metainfo.xml.in:19
 msgid "Exports to PDF and prints"
 msgstr ""
 
-#: data/com.oculusdesktop.cellmere.metainfo.xml.in:21
+#: data/org.orbylis.cellmere.metainfo.xml.in:21
 msgid ""
-"Cellmere's interface is native to Oculus Desktop. Calculation and file "
+"Cellmere's interface is native to Orbylis Desktop. Calculation and file "
 "handling use the open-source GridCraft engine, which is available under the "
 "MIT or Apache-2.0 licenses. Macros use the open-source tiny-vba engine."
 msgstr ""
 
-#: data/com.oculusdesktop.cellmere.metainfo.xml.in:22
+#: data/org.orbylis.cellmere.metainfo.xml.in:22
 msgid ""
 "Complex workbooks may not look or behave exactly as they do in other "
 "spreadsheets. Cellmere is not affiliated with or endorsed by Microsoft."
 msgstr ""
 
-#: data/com.oculusdesktop.cellmere.metainfo.xml.in:27
+#: data/org.orbylis.cellmere.metainfo.xml.in:27
 msgid "Editing a spreadsheet"
 msgstr ""
 
-#: data/com.oculusdesktop.cellmere.metainfo.xml.in:31
+#: data/org.orbylis.cellmere.metainfo.xml.in:31
 msgid "Dark style"
 msgstr ""
 
-#: data/com.oculusdesktop.cellmere.metainfo.xml.in:41
+#: data/org.orbylis.cellmere.metainfo.xml.in:41
 msgid "spreadsheet"
 msgstr ""
 
-#: data/com.oculusdesktop.cellmere.metainfo.xml.in:42
+#: data/org.orbylis.cellmere.metainfo.xml.in:42
 msgid "xlsx"
 msgstr ""
 
-#: data/com.oculusdesktop.cellmere.metainfo.xml.in:43
+#: data/org.orbylis.cellmere.metainfo.xml.in:43
 msgid "csv"
 msgstr ""
 
-#: data/com.oculusdesktop.cellmere.metainfo.xml.in:44
+#: data/org.orbylis.cellmere.metainfo.xml.in:44
 msgid "office"
 msgstr ""
 
-#: data/com.oculusdesktop.cellmere.metainfo.xml.in:74
+#: data/org.orbylis.cellmere.metainfo.xml.in:74
 msgid ""
 "Internal: shares more code with Quill (startup, recovery, printing and "
 "styling). No visible changes."
 msgstr ""
 
-#: data/com.oculusdesktop.cellmere.metainfo.xml.in:79
+#: data/org.orbylis.cellmere.metainfo.xml.in:79
 msgid ""
 "New from Template (Ctrl+Shift+N) starts a household budget, quarterly sales "
 "dashboard or gradebook, with a live preview of each."
 msgstr ""
 
-#: data/com.oculusdesktop.cellmere.metainfo.xml.in:84
+#: data/org.orbylis.cellmere.metainfo.xml.in:84
 msgid ""
 "First version: edit and save Excel workbooks, CSV and TSV, see charts and "
 "conditional formatting, run many macros once you allow them, export to PDF "
 "and print."
 msgstr ""
 
-#: data/com.oculusdesktop.cellmere.metainfo.xml.in:90
-msgid "Oculus Desktop Project"
+#: data/org.orbylis.cellmere.metainfo.xml.in:90
+msgid "Orbylis Desktop Project"
 msgstr ""
 
 #. A picture of the document, not a control: screen readers skip it.
-#: subprojects/oculus-craft/src/TemplateChooser.vala:52
+#: subprojects/orbylis-craft/src/TemplateChooser.vala:52
 msgid "Preview"
 msgstr ""
 
-#: subprojects/oculus-craft/src/WordArt.vala:118
+#: subprojects/orbylis-craft/src/WordArt.vala:118
 msgid "WordArt text"
 msgstr ""
 
-#: subprojects/oculus-craft/src/WordArt.vala:128
+#: subprojects/orbylis-craft/src/WordArt.vala:128
 msgid "WordArt styles"
 msgstr ""
 
-#: subprojects/oculus-craft/src/WordArt.vala:130
+#: subprojects/orbylis-craft/src/WordArt.vala:130
 msgid "Abc"
 msgstr ""
 
-#: subprojects/oculus-craft/src/WordArt.vala:163
+#: subprojects/orbylis-craft/src/WordArt.vala:163
 msgid "Text:"
 msgstr ""
 
-#: subprojects/oculus-craft/src/WordArt.vala:165
+#: subprojects/orbylis-craft/src/WordArt.vala:165
 msgid "Style"
 msgstr ""
 
-#: subprojects/oculus-craft/src/WordArt.vala:170
+#: subprojects/orbylis-craft/src/WordArt.vala:170
 msgid "Keep"
 msgstr ""
 
-#: subprojects/oculus-craft/src/WordArt.vala:172
+#: subprojects/orbylis-craft/src/WordArt.vala:172
 msgid "None"
 msgstr ""
 
-#: subprojects/oculus-craft/src/WordArt.vala:177
+#: subprojects/orbylis-craft/src/WordArt.vala:177
 msgid "Text transform"
 msgstr ""
 
-#: subprojects/oculus-craft/src/WordArt.vala:179
+#: subprojects/orbylis-craft/src/WordArt.vala:179
 msgid "Transform:"
 msgstr ""

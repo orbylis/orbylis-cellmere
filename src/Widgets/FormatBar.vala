@@ -1,5 +1,5 @@
 /*
- * Copyright 2026 Oculus Desktop Project
+ * Copyright 2026 Orbylis Desktop Project
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 
@@ -10,14 +10,14 @@ public class Cellmere.FormatBar : Gtk.Box {
     /** Hands keyboard focus back to the sheet after a choice. */
     public signal void done ();
 
-    private OculusCraft.FormatControls controls = new OculusCraft.FormatControls ("cellmere");
-    private OculusCraft.FontPicker fonts;
+    private OrbylisCraft.FormatControls controls = new OrbylisCraft.FormatControls ("cellmere");
+    private OrbylisCraft.FontPicker fonts;
     private Gtk.SpinButton size_spin;
     private Gtk.ToggleButton bold_button;
     private Gtk.ToggleButton italic_button;
     private Gtk.ToggleButton underline_button;
     private Gtk.ToggleButton wrap_button;
-    private OculusCraft.AlignmentGroup alignment_group;
+    private OrbylisCraft.AlignmentGroup alignment_group;
     private Gtk.DropDown number_dropdown;
 
     private const string[] ALIGNMENTS = { "left", "center", "right" };
@@ -186,7 +186,7 @@ public class Cellmere.FormatBar : Gtk.Box {
     }
 
     private static string string_params (string name, string value) {
-        return OculusCraft.FormatControls.string_params (name, value);
+        return OrbylisCraft.FormatControls.string_params (name, value);
     }
 
     private Gtk.Widget separator () {

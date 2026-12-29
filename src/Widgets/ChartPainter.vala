@@ -1,10 +1,10 @@
 /*
- * Copyright 2026 Oculus Desktop Project
+ * Copyright 2026 Orbylis Desktop Project
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 
 // Turns the engine's chart drawing instructions (points with the origin at the top left) into a GSK render
-// node. The node is built once per chart revision and kept (OculusCraft.NodeCache); each frame the sheet only
+// node. The node is built once per chart revision and kept (OrbylisCraft.NodeCache); each frame the sheet only
 // appends it under a translate and scale, so zooming and scrolling never rebuild or re-rasterise it, and the
 // fills, strokes and glyphs are drawn by the GPU renderer.
 namespace Cellmere.ChartPainter {
@@ -24,11 +24,11 @@ namespace Cellmere.ChartPainter {
     // Fills and strokes a path, as the instruction asks.
     private void paint (Gtk.Snapshot snapshot, Gsk.Path path, Json.Object o) {
         if (o.has_member ("fill") && !o.get_null_member ("fill")) {
-            OculusCraft.Paths.fill (snapshot, path, colour (o.get_array_member ("fill")));
+            OrbylisCraft.Paths.fill (snapshot, path, colour (o.get_array_member ("fill")));
         }
         if (o.has_member ("stroke") && !o.get_null_member ("stroke")) {
             var stroke = o.get_array_member ("stroke");
-            OculusCraft.Paths.stroke (snapshot, path, colour (stroke.get_array_element (0)), stroke.get_double_element (1));
+            OrbylisCraft.Paths.stroke (snapshot, path, colour (stroke.get_array_element (0)), stroke.get_double_element (1));
         }
     }
 
@@ -73,23 +73,23 @@ namespace Cellmere.ChartPainter {
             var o = wrapper.get_object_member (kind);
             switch (kind) {
                 case "Rect":
-                    paint (snapshot, OculusCraft.Paths.rectangle (num (o, "x"), num (o, "y"), num (o, "w"), num (o, "h")), o);
+                    paint (snapshot, OrbylisCraft.Paths.rectangle (num (o, "x"), num (o, "y"), num (o, "w"), num (o, "h")), o);
                     break;
                 case "Line":
-                    OculusCraft.Paths.stroke (snapshot, OculusCraft.Paths.polyline (points (o.get_array_member ("pts"))),
+                    OrbylisCraft.Paths.stroke (snapshot, OrbylisCraft.Paths.polyline (points (o.get_array_member ("pts"))),
                                               colour (o.get_array_member ("color")), num (o, "width"),
                                               o.get_boolean_member ("dash"));
                     break;
                 case "Polygon":
-                    paint (snapshot, OculusCraft.Paths.polyline (points (o.get_array_member ("pts")), true), o);
+                    paint (snapshot, OrbylisCraft.Paths.polyline (points (o.get_array_member ("pts")), true), o);
                     break;
                 case "Wedge":
                     // Angles run clockwise from 12 o'clock.
-                    paint (snapshot, OculusCraft.Paths.wedge (num (o, "cx"), num (o, "cy"), num (o, "r_outer"),
+                    paint (snapshot, OrbylisCraft.Paths.wedge (num (o, "cx"), num (o, "cy"), num (o, "r_outer"),
                                                               num (o, "r_inner"), num (o, "a0"), num (o, "a1")), o);
                     break;
                 case "Circle":
-                    paint (snapshot, OculusCraft.Paths.circle (num (o, "cx"), num (o, "cy"), num (o, "r")), o);
+                    paint (snapshot, OrbylisCraft.Paths.circle (num (o, "cx"), num (o, "cy"), num (o, "r")), o);
                     break;
                 case "Text":
                     text (snapshot, context, o);

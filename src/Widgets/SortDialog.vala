@@ -1,11 +1,11 @@
 /*
- * Copyright 2026 Oculus Desktop Project
+ * Copyright 2026 Orbylis Desktop Project
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 
 // Custom Sort: up to three levels, each a column and a direction. The engine asks for it (a `dialog` request
 // named "sort") when data.sort comes without keys, with the range, the header guess and the sheet.
-using OculusCraft;
+using OrbylisCraft;
 
 namespace Cellmere.SortDialog {
     private const int LEVELS = 3;

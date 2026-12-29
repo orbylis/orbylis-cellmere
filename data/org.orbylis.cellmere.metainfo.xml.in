@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <component type="desktop-application">
-  <id>com.oculusdesktop.cellmere</id>
-  <launchable type="desktop-id">com.oculusdesktop.cellmere.desktop</launchable>
-  <translation type="gettext">com.oculusdesktop.cellmere</translation>
+  <id>org.orbylis.cellmere</id>
+  <launchable type="desktop-id">org.orbylis.cellmere.desktop</launchable>
+  <translation type="gettext">org.orbylis.cellmere</translation>
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>GPL-3.0-or-later</project_license>
 
   <name>Cellmere</name>
   <summary>Work with spreadsheets</summary>
   <description>
-    <p>Cellmere is a spreadsheet for Oculus Desktop. Open a workbook, change it, calculate and save it again.</p>
+    <p>Cellmere is a spreadsheet for Orbylis Desktop. Open a workbook, change it, calculate and save it again.</p>
     <ul>
       <li>Opens and saves Excel workbooks (XLSX and XLSM), CSV and TSV</li>
       <li>Formulas with function suggestions, point-and-click references and autofill</li>
@@ -18,18 +18,18 @@
       <li>Runs many Excel macros once you allow it, without giving them access to your files or the network</li>
       <li>Exports to PDF and prints</li>
     </ul>
-    <p>Cellmere's interface is native to Oculus Desktop. Calculation and file handling use the open-source GridCraft engine, which is available under the MIT or Apache-2.0 licenses. Macros use the open-source tiny-vba engine.</p>
+    <p>Cellmere's interface is native to Orbylis Desktop. Calculation and file handling use the open-source GridCraft engine, which is available under the MIT or Apache-2.0 licenses. Macros use the open-source tiny-vba engine.</p>
     <p>Complex workbooks may not look or behave exactly as they do in other spreadsheets. Cellmere is not affiliated with or endorsed by Microsoft.</p>
   </description>
 
   <screenshots>
     <screenshot type="default">
       <caption>Editing a spreadsheet</caption>
-      <image type="source" width="1000" height="720">https://raw.githubusercontent.com/oculus-desktop/oculus-cellmere/main/data/screenshots/editing.png</image>
+      <image type="source" width="1000" height="720">https://raw.githubusercontent.com/orbylis/orbylis-cellmere/main/data/screenshots/editing.png</image>
     </screenshot>
     <screenshot>
       <caption>Dark style</caption>
-      <image type="source" width="1000" height="720">https://raw.githubusercontent.com/oculus-desktop/oculus-cellmere/main/data/screenshots/dark.png</image>
+      <image type="source" width="1000" height="720">https://raw.githubusercontent.com/orbylis/orbylis-cellmere/main/data/screenshots/dark.png</image>
     </screenshot>
   </screenshots>
 
@@ -52,7 +52,7 @@
   <content_rating type="oars-1.1" />
 
   <provides>
-    <binary>com.oculusdesktop.cellmere</binary>
+    <binary>org.orbylis.cellmere</binary>
     <mediatype>application/vnd.openxmlformats-officedocument.spreadsheetml.sheet</mediatype>
     <mediatype>application/vnd.ms-excel.sheet.macroEnabled.12</mediatype>
     <mediatype>application/vnd.ms-excel</mediatype>
@@ -119,10 +119,10 @@
     </release>
   </releases>
 
-  <developer id="com.oculusdesktop">
-    <name translatable="no">Oculus Desktop Project</name>
+  <developer id="org.orbylis">
+    <name translatable="no">Orbylis Desktop Project</name>
   </developer>
-  <url type="homepage">https://oculusdesktop.com/</url>
-  <url type="bugtracker">https://github.com/oculus-desktop/oculus-cellmere/issues</url>
-  <url type="vcs-browser">https://github.com/oculus-desktop/oculus-cellmere</url>
+  <url type="homepage">https://orbylis.org/</url>
+  <url type="bugtracker">https://github.com/orbylis/orbylis-cellmere/issues</url>
+  <url type="vcs-browser">https://github.com/orbylis/orbylis-cellmere</url>
 </component>

@@ -1,11 +1,11 @@
 /*
- * Copyright 2026 Oculus Desktop Project
+ * Copyright 2026 Orbylis Desktop Project
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 
 // Comments, links, pictures, chart options and page setup: each builds the parameters of engine
 // commands from a small form.
-using OculusCraft;
+using OrbylisCraft;
 
 namespace Cellmere.ObjectDialogs {
     private string json (Json.Builder b) {

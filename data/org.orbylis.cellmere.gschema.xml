@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <schemalist>
-  <schema path="/com/oculusdesktop/cellmere/" id="com.oculusdesktop.cellmere">
+  <schema path="/org/orbylis/cellmere/" id="org.orbylis.cellmere">
     <key name="window-maximized" type="b">
       <default>false</default>
       <summary>Whether the window was maximized on last run</summary>

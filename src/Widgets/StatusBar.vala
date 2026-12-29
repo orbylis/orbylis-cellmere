@@ -1,10 +1,10 @@
 /*
- * Copyright 2026 Oculus Desktop Project
+ * Copyright 2026 Orbylis Desktop Project
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 
 // Under the grid: the sheet tabs, then the sum, average and count of the selection, and the zoom.
-public class Cellmere.StatusBar : OculusCraft.StatusBar {
+public class Cellmere.StatusBar : OrbylisCraft.StatusBar {
     private SheetView sheet;
     private Gtk.Label totals = new Gtk.Label ("") { ellipsize = Pango.EllipsizeMode.START };
     private uint pending = 0;

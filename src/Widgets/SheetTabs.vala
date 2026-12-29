@@ -1,9 +1,9 @@
 /*
- * Copyright 2026 Oculus Desktop Project
+ * Copyright 2026 Orbylis Desktop Project
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 
-using OculusCraft;
+using OrbylisCraft;
 
 // The sheets of the workbook, under the grid. Right-click or double-click a tab to rename, move
 // or delete it.

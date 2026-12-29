@@ -1,12 +1,12 @@
 /*
- * Copyright 2026 Oculus Desktop Project
+ * Copyright 2026 Orbylis Desktop Project
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 
 // Async facade over the Rust engine (vapi/cellmere-engine.vapi), as in Quill: one worker thread
 // creates, uses and frees the engine session; everything else queues jobs for it and gets results
 // back on the main loop, so a long recalculation never freezes the window.
-public class Cellmere.Engine.Session : OculusCraft.EngineSession {
+public class Cellmere.Engine.Session : OrbylisCraft.EngineSession {
     public class Result : Object {
         public bool ok { get; set; }
         public string? error { get; set; }

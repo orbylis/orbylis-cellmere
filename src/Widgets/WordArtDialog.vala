@@ -1,10 +1,10 @@
 /*
- * Copyright 2026 Oculus Desktop Project
+ * Copyright 2026 Orbylis Desktop Project
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 
 // Insert › WordArt: the shared gallery with GridCraft's ten presets. The engine knows them by name.
-using OculusCraft;
+using OrbylisCraft;
 
 namespace Cellmere.WordArtPicker {
     private WordArtStyle[] presets () {

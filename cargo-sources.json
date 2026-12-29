@@ -7,19 +7,19 @@
     },
     {
         "type": "git",
-        "url": "https://github.com/oculus-desktop/gridcraft",
+        "url": "https://github.com/orbylis/gridcraft",
         "commit": "9bccbb1ce90ba38fd6007366d34f2006252efeb7",
         "dest": "flatpak-cargo/git/gridcraft-9bccbb1"
     },
     {
         "type": "git",
-        "url": "https://github.com/oculus-desktop/oculus-craft",
+        "url": "https://github.com/orbylis/orbylis-craft",
         "commit": "a078844b98d83d26cf53a24e1a10ef98c8a442d1",
-        "dest": "flatpak-cargo/git/oculus-craft-a078844"
+        "dest": "flatpak-cargo/git/orbylis-craft-a078844"
     },
     {
         "type": "git",
-        "url": "https://github.com/oculus-desktop/tiny-vba",
+        "url": "https://github.com/orbylis/tiny-vba",
         "commit": "b82fc02cd78a99e454a370c2a4f4fe4e1747811e",
         "dest": "flatpak-cargo/git/tiny-vba-b82fc02"
     },
@@ -1549,19 +1549,19 @@
     {
         "type": "shell",
         "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/oculus-craft-a078844/rust\" \"cargo/vendor/oculus-craft-ffi\""
+            "cp -r --reflink=auto \"flatpak-cargo/git/orbylis-craft-a078844/rust\" \"cargo/vendor/orbylis-craft-ffi\""
         ]
     },
     {
         "type": "inline",
-        "contents": "[package]\nname = \"oculus-craft-ffi\"\nversion = \"0.1.0\"\nedition = \"2024\"\nlicense = \"GPL-3.0-or-later\"\npublish = false\ndescription = \"Helpers shared by the Quill and Cellmere engine bridges: C-string and panic plumbing, and saving through the document portal\"\n\n[dependencies]\nserde_json = \"1\"\n",
-        "dest": "cargo/vendor/oculus-craft-ffi",
+        "contents": "[package]\nname = \"orbylis-craft-ffi\"\nversion = \"0.1.0\"\nedition = \"2024\"\nlicense = \"GPL-3.0-or-later\"\npublish = false\ndescription = \"Helpers shared by the Quill and Cellmere engine bridges: C-string and panic plumbing, and saving through the document portal\"\n\n[dependencies]\nserde_json = \"1\"\n",
+        "dest": "cargo/vendor/orbylis-craft-ffi",
         "dest-filename": "Cargo.toml"
     },
     {
         "type": "inline",
         "contents": "{\"package\": null, \"files\": {}}",
-        "dest": "cargo/vendor/oculus-craft-ffi",
+        "dest": "cargo/vendor/orbylis-craft-ffi",
         "dest-filename": ".cargo-checksum.json"
     },
     {
@@ -2835,7 +2835,7 @@
     },
     {
         "type": "inline",
-        "contents": "[source.vendored-sources]\ndirectory = \"cargo/vendor\"\n\n[source.crates-io]\nreplace-with = \"vendored-sources\"\n\n[source.\"https://github.com/storytold/craft-libs\"]\ngit = \"https://github.com/storytold/craft-libs\"\nreplace-with = \"vendored-sources\"\nrev = \"8fa4db64a9bb943520259ea95331a303ba788f21\"\n\n[source.\"https://github.com/oculus-desktop/gridcraft\"]\ngit = \"https://github.com/oculus-desktop/gridcraft\"\nreplace-with = \"vendored-sources\"\nrev = \"9bccbb1ce90ba38fd6007366d34f2006252efeb7\"\n\n[source.\"https://github.com/oculus-desktop/oculus-craft\"]\ngit = \"https://github.com/oculus-desktop/oculus-craft\"\nreplace-with = \"vendored-sources\"\nrev = \"a078844b98d83d26cf53a24e1a10ef98c8a442d1\"\n\n[source.\"https://github.com/oculus-desktop/tiny-vba\"]\ngit = \"https://github.com/oculus-desktop/tiny-vba\"\nreplace-with = \"vendored-sources\"\nrev = \"b82fc02cd78a99e454a370c2a4f4fe4e1747811e\"\n",
+        "contents": "[source.vendored-sources]\ndirectory = \"cargo/vendor\"\n\n[source.crates-io]\nreplace-with = \"vendored-sources\"\n\n[source.\"https://github.com/storytold/craft-libs\"]\ngit = \"https://github.com/storytold/craft-libs\"\nreplace-with = \"vendored-sources\"\nrev = \"8fa4db64a9bb943520259ea95331a303ba788f21\"\n\n[source.\"https://github.com/orbylis/gridcraft\"]\ngit = \"https://github.com/orbylis/gridcraft\"\nreplace-with = \"vendored-sources\"\nrev = \"9bccbb1ce90ba38fd6007366d34f2006252efeb7\"\n\n[source.\"https://github.com/orbylis/orbylis-craft\"]\ngit = \"https://github.com/orbylis/orbylis-craft\"\nreplace-with = \"vendored-sources\"\nrev = \"a078844b98d83d26cf53a24e1a10ef98c8a442d1\"\n\n[source.\"https://github.com/orbylis/tiny-vba\"]\ngit = \"https://github.com/orbylis/tiny-vba\"\nreplace-with = \"vendored-sources\"\nrev = \"b82fc02cd78a99e454a370c2a4f4fe4e1747811e\"\n",
         "dest": "cargo",
         "dest-filename": "config"
     }

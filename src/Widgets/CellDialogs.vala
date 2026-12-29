@@ -1,11 +1,11 @@
 /*
- * Copyright 2026 Oculus Desktop Project
+ * Copyright 2026 Orbylis Desktop Project
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 
 // Small forms for the engine's row and column sizes, AutoFilter conditions, data validation and
 // conditional formatting. Each only builds the parameters of one command, run on the selection.
-using OculusCraft;
+using OrbylisCraft;
 
 namespace Cellmere.CellDialogs {
     private string json (Json.Builder b) {

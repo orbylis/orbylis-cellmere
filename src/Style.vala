@@ -1,5 +1,5 @@
 /*
- * Copyright 2026 Oculus Desktop Project
+ * Copyright 2026 Orbylis Desktop Project
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 
@@ -12,9 +12,9 @@ namespace Cellmere.Style {
         return new Marble.Brand ("#6cc18f", "#185c37");
     }
 
-    /** Loads the app's CSS (the shared rules come from liboculuscraft). Call once the display exists. */
+    /** Loads the app's CSS (the shared rules come from liborbyliscraft). Call once the display exists. */
     public void load () {
-        OculusCraft.Style.load ("cellmere", """
+        OrbylisCraft.Style.load ("cellmere", """
             /* The in-cell editor is part of the sheet, which is white in both styles. */
             text.cellmere-editor {
                 background-color: white;

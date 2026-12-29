@@ -1,30 +1,30 @@
 /*
- * Copyright 2026 Oculus Desktop Project
+ * Copyright 2026 Orbylis Desktop Project
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 
-public class Cellmere.Application : OculusCraft.Application {
+public class Cellmere.Application : OrbylisCraft.Application {
     public static GLib.Settings settings;
-    public static OculusCraft.Recovery recovery;
+    public static OrbylisCraft.Recovery recovery;
 
     static construct {
         GLib.Intl.setlocale (LocaleCategory.ALL, "");
         GLib.Intl.bindtextdomain (GETTEXT_PACKAGE, LOCALEDIR);
         GLib.Intl.bind_textdomain_codeset (GETTEXT_PACKAGE, "UTF-8");
         GLib.Intl.textdomain (GETTEXT_PACKAGE);
-        recovery = new OculusCraft.Recovery ("cellmere", _("Untitled Spreadsheet"), { "xlsx", "xlsm" });
+        recovery = new OrbylisCraft.Recovery ("cellmere", _("Untitled Spreadsheet"), { "xlsx", "xlsm" });
     }
 
     public Application () {
-        base ("com.oculusdesktop.cellmere", _("Start a new spreadsheet"));
+        base ("org.orbylis.cellmere", _("Start a new spreadsheet"));
     }
 
-    protected override OculusCraft.AppWindow create_window () {
+    protected override OrbylisCraft.AppWindow create_window () {
         return new MainWindow (this);
     }
 
     protected override void configure () {
-        settings = new Settings ("com.oculusdesktop.cellmere");
+        settings = new Settings ("org.orbylis.cellmere");
         Style.load ();
         set_accels_for_action ("app.quit", { "<Control>q" });
         set_accels_for_action ("win.new", { "<Control>n" });

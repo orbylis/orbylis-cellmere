@@ -9,10 +9,10 @@ Categories=Office;Spreadsheet;
 Keywords=spreadsheet;excel;xlsx;xlsm;csv;table;calculate;office;
 MimeType=application/vnd.openxmlformats-officedocument.spreadsheetml.sheet;application/vnd.ms-excel.sheet.macroEnabled.12;application/vnd.openxmlformats-officedocument.spreadsheetml.template;application/vnd.ms-excel.template.macroEnabled.12;application/vnd.ms-excel;text/csv;text/tab-separated-values;application/vnd.oasis.opendocument.spreadsheet;
 
-Icon=com.oculusdesktop.cellmere
+Icon=org.orbylis.cellmere
 # Not DBusActivatable: GIO would then send the raw URI of a file (onedrive://...) over D-Bus and skip Exec, so files on
 # online accounts would never reach the document portal.
-Exec=com.oculusdesktop.cellmere %F
+Exec=org.orbylis.cellmere %F
 Actions=new-document;
 Terminal=false
 StartupNotify=true
@@ -20,4 +20,4 @@ OnlyShowIn=Pantheon;
 
 [Desktop Action new-document]
 Name=New Spreadsheet
-Exec=com.oculusdesktop.cellmere --new-document
+Exec=org.orbylis.cellmere --new-document

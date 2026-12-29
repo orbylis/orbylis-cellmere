@@ -1,18 +1,18 @@
 /*
- * Copyright 2026 Oculus Desktop Project
+ * Copyright 2026 Orbylis Desktop Project
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 
-using OculusCraft;
+using OrbylisCraft;
 
 // One workbook per window, laid out and behaving like Quill. Every file the window touches comes
 // from a file chooser, a drop or the system, so the sandbox needs no file permissions.
-public class Cellmere.MainWindow : OculusCraft.DocumentWindow {
+public class Cellmere.MainWindow : OrbylisCraft.DocumentWindow {
     private Engine.Session session;
     public SheetView sheet_view { get; private set; }
     private FormatBar format_bar;
     private FormulaBar formula_bar;
-    private OculusCraft.FindBar find_bar;
+    private OrbylisCraft.FindBar find_bar;
     private SheetFinder finder;
     public MacroBar macro_bar { get; private set; }
     private SheetTabs sheet_tabs;
@@ -23,7 +23,7 @@ public class Cellmere.MainWindow : OculusCraft.DocumentWindow {
     private Gtk.Label notice_text = new Gtk.Label ("") { xalign = 0, wrap = true, hexpand = true };
     private Menu recent_section;
 
-    private OculusCraft.Recovery.Entry? pending_recovery = null;
+    private OrbylisCraft.Recovery.Entry? pending_recovery = null;
 
     private const string[] OPENABLE = { "xlsx", "xlsm", "xltx", "xltm", "xls", "xlt", "xlsb", "ods", "csv", "tsv", "tab", "txt", "slk", "html", "htm" };
     private const string[] SAVE_FORMATS = { "xlsx", "xlsm", "csv", "tsv" };
@@ -51,7 +51,7 @@ public class Cellmere.MainWindow : OculusCraft.DocumentWindow {
 
         var welcome = new Granite.Placeholder (_("Work It Out")) {
             description = _("Start a new spreadsheet or open an existing one. Cellmere works with Excel workbooks, CSV and TSV."),
-            icon = new ThemedIcon ("com.oculusdesktop.cellmere")
+            icon = new ThemedIcon ("org.orbylis.cellmere")
         };
         welcome.append_button (new ThemedIcon ("document-new"), _("New Spreadsheet"), _("Start with an empty sheet"))
             .clicked.connect (() => on_new ());
@@ -63,7 +63,7 @@ public class Cellmere.MainWindow : OculusCraft.DocumentWindow {
         format_bar = new FormatBar ();
         formula_bar = new FormulaBar (sheet_view);
         finder = new SheetFinder (sheet_view);
-        find_bar = new OculusCraft.FindBar (finder);
+        find_bar = new OrbylisCraft.FindBar (finder);
         sheet_tabs = new SheetTabs (sheet_view);
         status_bar = new StatusBar (sheet_view, sheet_tabs);
         macro_bar = new MacroBar (sheet_view);
@@ -104,7 +104,7 @@ public class Cellmere.MainWindow : OculusCraft.DocumentWindow {
         // The places F6 goes round, in this order; the grid keeps Tab for moving between cells.
         panes = { sheet_view, formula_bar, format_bar, get_titlebar (), find_bar, macro_bar, sheet_tabs,
                   status_bar.zoom };
-        OculusCraft.Style.add_context_menu_keys (sheet_tabs, () => sheet_tabs.show_focused_menu ());
+        OrbylisCraft.Style.add_context_menu_keys (sheet_tabs, () => sheet_tabs.show_focused_menu ());
 
         var file_drop = new Gtk.DropTarget (typeof (Gdk.FileList), Gdk.DragAction.COPY);
         file_drop.drop.connect ((value, x, y) => {
@@ -156,11 +156,11 @@ public class Cellmere.MainWindow : OculusCraft.DocumentWindow {
 
     }
 
-    // Header bar buttons use the full-colour 24px icons, as the other Oculus apps do.
+    // Header bar buttons use the full-colour 24px icons, as the other Orbylis apps do.
     private static Gtk.Button toolbar_button (string icon, string action, string label) {
         var button = new Gtk.Button () {
             child = new Gtk.Image.from_icon_name (icon) { icon_size = Gtk.IconSize.LARGE },
-            tooltip_markup = OculusCraft.Application.accel_tooltip (action, label),
+            tooltip_markup = OrbylisCraft.Application.accel_tooltip (action, label),
             action_name = action
         };
         button.update_property (Gtk.AccessibleProperty.LABEL, label, -1);
@@ -180,7 +180,7 @@ public class Cellmere.MainWindow : OculusCraft.DocumentWindow {
             primary = true
         };
         var find_button = new Gtk.Button.from_icon_name ("edit-find-symbolic") {
-            tooltip_markup = OculusCraft.Application.accel_tooltip ("win.find", _("Find…")),
+            tooltip_markup = OrbylisCraft.Application.accel_tooltip ("win.find", _("Find…")),
             action_name = "win.find"
         };
         find_button.update_property (Gtk.AccessibleProperty.LABEL, _("Find…"), -1);
@@ -445,7 +445,7 @@ public class Cellmere.MainWindow : OculusCraft.DocumentWindow {
     }
 
     /** The open thesaurus dialog, if any (test access). */
-    public OculusCraft.ThesaurusDialog? thesaurus_dialog { get; private set; default = null; }
+    public OrbylisCraft.ThesaurusDialog? thesaurus_dialog { get; private set; default = null; }
 
     /**
      * Synonyms for the word at the caret while a cell is being typed in, else for the words of the selected cell;
@@ -481,7 +481,7 @@ public class Cellmere.MainWindow : OculusCraft.DocumentWindow {
             toast (_("Select a cell with a word in it to look it up"));
             return false;
         }
-        var dialog = new OculusCraft.ThesaurusDialog () { transient_for = this };
+        var dialog = new OrbylisCraft.ThesaurusDialog () { transient_for = this };
         dialog.chosen.connect ((word, index, synonym) => {
             if (editing) {
                 sheet_view.replace_in_editor (start, end, synonym);
@@ -933,7 +933,7 @@ public class Cellmere.MainWindow : OculusCraft.DocumentWindow {
         }
     }
 
-    protected override OculusCraft.DocumentWindow new_window () {
+    protected override OrbylisCraft.DocumentWindow new_window () {
         return new MainWindow (application);
     }
 
@@ -1026,7 +1026,7 @@ public class Cellmere.MainWindow : OculusCraft.DocumentWindow {
     }
 
     /** Opens a copy left behind by a session that did not finish; Save asks where to keep it. */
-    public override void recover (OculusCraft.Recovery.Entry entry) {
+    public override void recover (OrbylisCraft.Recovery.Entry entry) {
         pending_recovery = entry;
         base.recover (entry);
     }
@@ -1052,7 +1052,7 @@ public class Cellmere.MainWindow : OculusCraft.DocumentWindow {
         if (opening) {
             return;
         }
-        var chooser = new OculusCraft.TemplateChooser () {
+        var chooser = new OrbylisCraft.TemplateChooser () {
             title = _("New from Template"),
             accept_label = _("Create"),
             icon_name = "x-office-spreadsheet"
@@ -1346,7 +1346,7 @@ public class Cellmere.MainWindow : OculusCraft.DocumentWindow {
     }
 
     private void show_about () {
-        show_about_dialog ("com.oculusdesktop.cellmere", VERSION,
+        show_about_dialog ("org.orbylis.cellmere", VERSION,
             _("Work with spreadsheets. Cellmere is not affiliated with or endorsed by Microsoft."),
             _("Spreadsheet engine"), { "GridCraft https://github.com/storytold/gridcraft" });
     }
@@ -1391,7 +1391,7 @@ public class Cellmere.MainWindow : OculusCraft.DocumentWindow {
         // What a model may do goes through Marble's tools: it reads through the read tools, and the formula is a draft the person
         // accepts on its card
         try {
-            ask_panel.use_tools (AskSheet.registry_for (this), "com.oculusdesktop.cellmere", "sheet.put_formula", "formula");
+            ask_panel.use_tools (AskSheet.registry_for (this), "org.orbylis.cellmere", "sheet.put_formula", "formula");
         } catch (Error e) {
             warning ("Ask tools: %s", e.message);
         }

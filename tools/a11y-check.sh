@@ -25,7 +25,7 @@ dbus-run-session -- bash -c '
     /usr/libexec/at-spi2-registryd >/tmp/'"$SOCKET"'-registry.log 2>&1 &
     sleep 1
     export WAYLAND_DISPLAY='"$SOCKET"' GDK_BACKEND=wayland CELLMERE_HEADLESS=1 GSETTINGS_BACKEND=memory GSETTINGS_SCHEMA_DIR='"$BUILD"'/data
-    '"$BUILD"'/com.oculusdesktop.cellmere "'"$DOC"'" >/tmp/'"$SOCKET"'-app.log 2>&1 &
+    '"$BUILD"'/org.orbylis.cellmere "'"$DOC"'" >/tmp/'"$SOCKET"'-app.log 2>&1 &
     app_pid=$!
     python3 '"$HERE"'/a11y-check.py ${A11Y_ARGS:-}
     status=$?

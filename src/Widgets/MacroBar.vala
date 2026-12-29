@@ -1,9 +1,9 @@
 /*
- * Copyright 2026 Oculus Desktop Project
+ * Copyright 2026 Orbylis Desktop Project
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 
-using OculusCraft;
+using OrbylisCraft;
 
 // Everything about macros the user sees: the question whether to enable them, the Stop button while
 // one runs, its message boxes and errors. The engine runs a macro one short slice per call, so the

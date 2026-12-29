@@ -101,5 +101,5 @@ fn write_fixture() {
     let sheet = Arc::make_mut(&mut doc.wb).sheet_mut(0).unwrap();
     sheet.shapes[0].on_action = Some("Fill".into());
     let bytes = write_xlsx_as(&doc.wb, XlsxKind::MacroWorkbook).unwrap();
-    std::fs::write("/var/home/justin/Sources/oculus-desktop/oculus-cellmere/engine/tests/fixtures/macros.xlsm", bytes).unwrap();
+    std::fs::write("/var/home/justin/Sources/orbylis-desktop/orbylis-cellmere/engine/tests/fixtures/macros.xlsm", bytes).unwrap();
 }

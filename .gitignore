@@ -2,4 +2,4 @@ build/
 build-flatpak/
 .flatpak-builder/
 engine/target/
-subprojects/oculus-craft
+subprojects/orbylis-craft

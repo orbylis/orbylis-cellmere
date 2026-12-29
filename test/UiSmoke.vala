@@ -1,5 +1,5 @@
 /*
- * Copyright 2026 Oculus Desktop Project
+ * Copyright 2026 Orbylis Desktop Project
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 
@@ -755,8 +755,8 @@ private async void usability () {
     yield enter (sheet, "A12", "Cat");
     yield sheet.run ("selection.set", "{\"range\":\"A1\"}");
     var finder = new Cellmere.SheetFinder (sheet);
-    OculusCraft.FindOptions plain = { false, false };
-    OculusCraft.FindOptions word = { false, true };
+    OrbylisCraft.FindOptions plain = { false, false };
+    OrbylisCraft.FindOptions word = { false, true };
     assert_cmpstr ((yield finder.find_match ("cat", plain, true)), CompareOperator.EQ, "1 of 3");
     assert_cmpstr ((yield finder.find_match ("cat", plain, false)), CompareOperator.EQ, "3 of 3");
     assert_cmpstr ((yield finder.find_match ("cat", word, true)), CompareOperator.EQ, "1 of 2");
@@ -914,7 +914,7 @@ private async Marble.PendingCall? put_formula (Cellmere.MainWindow window, strin
     } catch (Error e) {
         error ("tools: %s", e.message);
     }
-    var runner = new Marble.ToolRunner (new Marble.ModelsClient ("/nonexistent/api.sock"), tools, "com.oculusdesktop.cellmere");
+    var runner = new Marble.ToolRunner (new Marble.ModelsClient ("/nonexistent/api.sock"), tools, "org.orbylis.cellmere");
     runner.log_func = (a, t, title) => {};
     Marble.PendingCall? card = null;
     try {

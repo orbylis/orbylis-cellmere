@@ -16,7 +16,7 @@ pub mod view;
 
 use std::ffi::c_char;
 
-use oculus_craft_ffi::ffi::{self, Slot, json_arg, text};
+use orbylis_craft_ffi::ffi::{self, Slot, json_arg, text};
 use serde_json::Value;
 use session::Workbench;
 
@@ -33,7 +33,7 @@ pub struct CmSession {
     slot: Slot,
 }
 
-oculus_craft_ffi::handle_exports!(CmSession, free: cm_session_free, error: cm_session_error, result: cm_session_result, string_free: cm_string_free);
+orbylis_craft_ffi::handle_exports!(CmSession, free: cm_session_free, error: cm_session_error, result: cm_session_result, string_free: cm_string_free);
 
 /// Runs `f` on the session, turning an error or panic into a status code.
 fn guard(s: &mut CmSession, f: impl FnOnce(&mut Workbench) -> Result<Option<Value>, String>) -> i32 {

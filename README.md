@@ -1,6 +1,6 @@
 # Cellmere
 
-A native Oculus Desktop spreadsheet. The UI is Vala, GTK4 and Granite and follows the elementary HIG. Workbooks are
+A native Orbylis Desktop spreadsheet. The UI is Vala, GTK4 and Granite and follows the elementary HIG. Workbooks are
 calculated and read and written by the [GridCraft](https://github.com/storytold/gridcraft) engine (MIT OR Apache-2.0),
 reached through a small C-ABI crate in `engine/`.
 
@@ -33,7 +33,7 @@ ninja -C build
 ## Flatpak
 
 ```
-flatpak-builder --install-deps-from=oculus --force-clean build-flatpak com.oculusdesktop.cellmere.yml
+flatpak-builder --install-deps-from=orbylis --force-clean build-flatpak org.orbylis.cellmere.yml
 ```
 
 Regenerate `cargo-sources.json` with `flatpak-cargo-generator.py` whenever `engine/Cargo.lock` changes.
@@ -63,7 +63,7 @@ the pane and goes into the active cell only when you press **Put in Cell** (an o
 are for reading and have no such button.
 
 What the model is told, when you press Ask and not before: the active cell and its contents, the selected range, and up
-to 40 rows of the selected values. The model runs on this computer through `oculus-models`. Putting in is refused if the
+to 40 rows of the selected values. The model runs on this computer through `orbylis-models`. Putting in is refused if the
 active cell changed since you asked, if the answer is not a single-line entry, or if the engine rejects the formula.
 
 Not done: cleaning or categorizing a column, charts from a description, asking about the whole workbook, and a diff view.

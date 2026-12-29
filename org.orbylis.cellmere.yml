@@ -1,11 +1,11 @@
-app-id: com.oculusdesktop.cellmere
-runtime: com.oculusdesktop.Platform
+app-id: org.orbylis.cellmere
+runtime: org.orbylis.Platform
 runtime-version: '27.0'
-sdk: com.oculusdesktop.Sdk
-# cargo and rustc; the Oculus SDK has no Rust of its own
+sdk: org.orbylis.Sdk
+# cargo and rustc; the Orbylis SDK has no Rust of its own
 sdk-extensions:
   - org.fedoraproject.Sdk.Extension.rust-stable
-command: com.oculusdesktop.cellmere
+command: org.orbylis.cellmere
 
 finish-args:
   - --share=ipc
@@ -13,9 +13,9 @@ finish-args:
   - --socket=fallback-x11
   - --device=dri
   # Ask: AI help with formulas, from the desktop's model service over a private socket. Not the network.
-  - --filesystem=xdg-run/oculus-models
+  - --filesystem=xdg-run/orbylis-models
   # Starts the model service when AI is turned on, and finds out whether it is (Marble's AiGate)
-  - --talk-name=com.oculusdesktop.Models1
+  - --talk-name=org.orbylis.Models1
   # No other filesystem, network or session-bus access, for the app or its macros: files come from the
   # file chooser and document portals, links and printing go through portals too.
 
@@ -32,13 +32,13 @@ modules:
       - type: dir
         path: .
         skip:
-          - subprojects/oculus-craft   # a development symlink; the real checkout is the next source
-      # liboculuscraft (shared dialogs and helpers), built by meson as a subproject. Pinned to a commit: bump
+          - subprojects/orbylis-craft   # a development symlink; the real checkout is the next source
+      # liborbyliscraft (shared dialogs and helpers), built by meson as a subproject. Pinned to a commit: bump
       # it together with any change to the API the app uses.
       - type: git
-        url: https://github.com/oculus-desktop/oculus-craft.git
+        url: https://github.com/orbylis/orbylis-craft.git
         commit: a078844b98d83d26cf53a24e1a10ef98c8a442d1
-        dest: subprojects/oculus-craft
+        dest: subprojects/orbylis-craft
         skip:
           - .flatpak-builder
           - engine/target
