@@ -13,10 +13,10 @@ crate-type = ["cdylib", "rlib"]
 # GridCraft (MIT OR Apache-2.0), from our copy of the branch that adds VBA through tiny-vba
 # (see THIRD-PARTY.md). Pinned to an exact commit: bump deliberately and re-run `cargo test`.
 [dependencies]
-orbylis-craft-ffi = { git = "https://github.com/orbylis/orbylis-craft", rev = "a078844b98d83d26cf53a24e1a10ef98c8a442d1" }
-gridcraft-engine = { git = "https://github.com/orbylis/gridcraft", rev = "9bccbb1ce90ba38fd6007366d34f2006252efeb7" }
-gridcraft-chart = { git = "https://github.com/orbylis/gridcraft", rev = "9bccbb1ce90ba38fd6007366d34f2006252efeb7" }
-gridcraft-vba = { git = "https://github.com/orbylis/gridcraft", rev = "9bccbb1ce90ba38fd6007366d34f2006252efeb7" }
+orbylis-craft-ffi = { git = "https://github.com/orbylis/orbylis-craft", rev = "647f6a42309eb18db1a1cdfa0363e7f80f096e15" }
+gridcraft-engine = { git = "https://github.com/orbylis/gridcraft", rev = "ce6d999ed1c263ff4a628b6df06f4c1de9197004" }
+gridcraft-chart = { git = "https://github.com/orbylis/gridcraft", rev = "ce6d999ed1c263ff4a628b6df06f4c1de9197004" }
+gridcraft-vba = { git = "https://github.com/orbylis/gridcraft", rev = "ce6d999ed1c263ff4a628b6df06f4c1de9197004" }
 serde_json = "1"
 
 [profile.release]
@@ -28,13 +28,13 @@ panic = "unwind"
 
 # GridCraft names tiny-vba by a tag on its author's repository; build our pinned copy instead.
 [patch."https://github.com/matt123p/tiny-vba.git"]
-vba-compiler = { git = "https://github.com/orbylis/tiny-vba.git", rev = "b82fc02cd78a99e454a370c2a4f4fe4e1747811e" }
-vba-diagnostics = { git = "https://github.com/orbylis/tiny-vba.git", rev = "b82fc02cd78a99e454a370c2a4f4fe4e1747811e" }
-vba-syntax = { git = "https://github.com/orbylis/tiny-vba.git", rev = "b82fc02cd78a99e454a370c2a4f4fe4e1747811e" }
-vba-vm = { git = "https://github.com/orbylis/tiny-vba.git", rev = "b82fc02cd78a99e454a370c2a4f4fe4e1747811e" }
-vba-ir = { git = "https://github.com/orbylis/tiny-vba.git", rev = "b82fc02cd78a99e454a370c2a4f4fe4e1747811e" }
-vba-foreign = { git = "https://github.com/orbylis/tiny-vba.git", rev = "b82fc02cd78a99e454a370c2a4f4fe4e1747811e" }
-vba-ide = { git = "https://github.com/orbylis/tiny-vba.git", rev = "b82fc02cd78a99e454a370c2a4f4fe4e1747811e" }
-vba-project = { git = "https://github.com/orbylis/tiny-vba.git", rev = "b82fc02cd78a99e454a370c2a4f4fe4e1747811e" }
-vba-values = { git = "https://github.com/orbylis/tiny-vba.git", rev = "b82fc02cd78a99e454a370c2a4f4fe4e1747811e" }
-vba-runtime = { git = "https://github.com/orbylis/tiny-vba.git", rev = "b82fc02cd78a99e454a370c2a4f4fe4e1747811e" }
+vba-compiler = { git = "https://github.com/orbylis/tiny-vba.git", rev = "5c25becc009752f999d5d8e4a077198ff57fbda1" }
+vba-diagnostics = { git = "https://github.com/orbylis/tiny-vba.git", rev = "5c25becc009752f999d5d8e4a077198ff57fbda1" }
+vba-syntax = { git = "https://github.com/orbylis/tiny-vba.git", rev = "5c25becc009752f999d5d8e4a077198ff57fbda1" }
+vba-vm = { git = "https://github.com/orbylis/tiny-vba.git", rev = "5c25becc009752f999d5d8e4a077198ff57fbda1" }
+vba-ir = { git = "https://github.com/orbylis/tiny-vba.git", rev = "5c25becc009752f999d5d8e4a077198ff57fbda1" }
+vba-foreign = { git = "https://github.com/orbylis/tiny-vba.git", rev = "5c25becc009752f999d5d8e4a077198ff57fbda1" }
+vba-ide = { git = "https://github.com/orbylis/tiny-vba.git", rev = "5c25becc009752f999d5d8e4a077198ff57fbda1" }
+vba-project = { git = "https://github.com/orbylis/tiny-vba.git", rev = "5c25becc009752f999d5d8e4a077198ff57fbda1" }
+vba-values = { git = "https://github.com/orbylis/tiny-vba.git", rev = "5c25becc009752f999d5d8e4a077198ff57fbda1" }
+vba-runtime = { git = "https://github.com/orbylis/tiny-vba.git", rev = "5c25becc009752f999d5d8e4a077198ff57fbda1" }
