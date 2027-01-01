@@ -1043,18 +1043,18 @@ dependencies = [
 ]
 
 [[package]]
+name = "once_cell"
+version = "1.21.4"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "9f7c3e4beb33f85d45ae3e3a1792185706c8e16d043238c593331cc7cd313b50"
+
+[[package]]
 name = "orbylis-craft-ffi"
 version = "0.1.0"
 source = "git+https://github.com/orbylis/orbylis-craft?rev=647f6a42309eb18db1a1cdfa0363e7f80f096e15#647f6a42309eb18db1a1cdfa0363e7f80f096e15"
 dependencies = [
  "serde_json",
 ]
-
-[[package]]
-name = "once_cell"
-version = "1.21.4"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "9f7c3e4beb33f85d45ae3e3a1792185706c8e16d043238c593331cc7cd313b50"
 
 [[package]]
 name = "phf"
@@ -1555,7 +1555,7 @@ dependencies = [
 [[package]]
 name = "vba-compiler"
 version = "0.1.0"
-source = "git+https://github.com/orbylis/tiny-vba.git?rev=5c25becc009752f999d5d8e4a077198ff57fbda1#5c25becc009752f999d5d8e4a077198ff57fbda1"
+source = "git+https://github.com/orbylis/tiny-vba.git?rev=5fc665c02fc10ab28c017e4c258d395e2ec09c30#5fc665c02fc10ab28c017e4c258d395e2ec09c30"
 dependencies = [
  "vba-diagnostics",
  "vba-foreign",
@@ -1568,7 +1568,7 @@ dependencies = [
 [[package]]
 name = "vba-debug"
 version = "0.1.0"
-source = "git+https://github.com/orbylis/tiny-vba.git?rev=5c25becc009752f999d5d8e4a077198ff57fbda1#5c25becc009752f999d5d8e4a077198ff57fbda1"
+source = "git+https://github.com/orbylis/tiny-vba.git?rev=5fc665c02fc10ab28c017e4c258d395e2ec09c30#5fc665c02fc10ab28c017e4c258d395e2ec09c30"
 dependencies = [
  "vba-diagnostics",
  "vba-vm",
@@ -1577,12 +1577,12 @@ dependencies = [
 [[package]]
 name = "vba-diagnostics"
 version = "0.1.0"
-source = "git+https://github.com/orbylis/tiny-vba.git?rev=5c25becc009752f999d5d8e4a077198ff57fbda1#5c25becc009752f999d5d8e4a077198ff57fbda1"
+source = "git+https://github.com/orbylis/tiny-vba.git?rev=5fc665c02fc10ab28c017e4c258d395e2ec09c30#5fc665c02fc10ab28c017e4c258d395e2ec09c30"
 
 [[package]]
 name = "vba-foreign"
 version = "0.1.0"
-source = "git+https://github.com/orbylis/tiny-vba.git?rev=5c25becc009752f999d5d8e4a077198ff57fbda1#5c25becc009752f999d5d8e4a077198ff57fbda1"
+source = "git+https://github.com/orbylis/tiny-vba.git?rev=5fc665c02fc10ab28c017e4c258d395e2ec09c30#5fc665c02fc10ab28c017e4c258d395e2ec09c30"
 dependencies = [
  "vba-diagnostics",
  "vba-values",
@@ -1591,7 +1591,7 @@ dependencies = [
 [[package]]
 name = "vba-ide"
 version = "0.1.0"
-source = "git+https://github.com/orbylis/tiny-vba.git?rev=5c25becc009752f999d5d8e4a077198ff57fbda1#5c25becc009752f999d5d8e4a077198ff57fbda1"
+source = "git+https://github.com/orbylis/tiny-vba.git?rev=5fc665c02fc10ab28c017e4c258d395e2ec09c30#5fc665c02fc10ab28c017e4c258d395e2ec09c30"
 dependencies = [
  "vba-compiler",
  "vba-debug",
@@ -1608,7 +1608,7 @@ dependencies = [
 [[package]]
 name = "vba-ir"
 version = "0.1.0"
-source = "git+https://github.com/orbylis/tiny-vba.git?rev=5c25becc009752f999d5d8e4a077198ff57fbda1#5c25becc009752f999d5d8e4a077198ff57fbda1"
+source = "git+https://github.com/orbylis/tiny-vba.git?rev=5fc665c02fc10ab28c017e4c258d395e2ec09c30#5fc665c02fc10ab28c017e4c258d395e2ec09c30"
 dependencies = [
  "vba-diagnostics",
  "vba-values",
@@ -1617,7 +1617,7 @@ dependencies = [
 [[package]]
 name = "vba-project"
 version = "0.1.0"
-source = "git+https://github.com/orbylis/tiny-vba.git?rev=5c25becc009752f999d5d8e4a077198ff57fbda1#5c25becc009752f999d5d8e4a077198ff57fbda1"
+source = "git+https://github.com/orbylis/tiny-vba.git?rev=5fc665c02fc10ab28c017e4c258d395e2ec09c30#5fc665c02fc10ab28c017e4c258d395e2ec09c30"
 dependencies = [
  "cfb",
  "encoding_rs",
@@ -1628,7 +1628,7 @@ dependencies = [
 [[package]]
 name = "vba-runtime"
 version = "0.1.0"
-source = "git+https://github.com/orbylis/tiny-vba.git?rev=5c25becc009752f999d5d8e4a077198ff57fbda1#5c25becc009752f999d5d8e4a077198ff57fbda1"
+source = "git+https://github.com/orbylis/tiny-vba.git?rev=5fc665c02fc10ab28c017e4c258d395e2ec09c30#5fc665c02fc10ab28c017e4c258d395e2ec09c30"
 dependencies = [
  "encoding_rs",
  "vba-diagnostics",
@@ -1638,7 +1638,7 @@ dependencies = [
 [[package]]
 name = "vba-semantics"
 version = "0.1.0"
-source = "git+https://github.com/orbylis/tiny-vba.git?rev=5c25becc009752f999d5d8e4a077198ff57fbda1#5c25becc009752f999d5d8e4a077198ff57fbda1"
+source = "git+https://github.com/orbylis/tiny-vba.git?rev=5fc665c02fc10ab28c017e4c258d395e2ec09c30#5fc665c02fc10ab28c017e4c258d395e2ec09c30"
 dependencies = [
  "vba-diagnostics",
  "vba-foreign",
@@ -1650,7 +1650,7 @@ dependencies = [
 [[package]]
 name = "vba-syntax"
 version = "0.1.0"
-source = "git+https://github.com/orbylis/tiny-vba.git?rev=5c25becc009752f999d5d8e4a077198ff57fbda1#5c25becc009752f999d5d8e4a077198ff57fbda1"
+source = "git+https://github.com/orbylis/tiny-vba.git?rev=5fc665c02fc10ab28c017e4c258d395e2ec09c30#5fc665c02fc10ab28c017e4c258d395e2ec09c30"
 dependencies = [
  "vba-diagnostics",
 ]
@@ -1658,7 +1658,7 @@ dependencies = [
 [[package]]
 name = "vba-values"
 version = "0.1.0"
-source = "git+https://github.com/orbylis/tiny-vba.git?rev=5c25becc009752f999d5d8e4a077198ff57fbda1#5c25becc009752f999d5d8e4a077198ff57fbda1"
+source = "git+https://github.com/orbylis/tiny-vba.git?rev=5fc665c02fc10ab28c017e4c258d395e2ec09c30#5fc665c02fc10ab28c017e4c258d395e2ec09c30"
 dependencies = [
  "vba-diagnostics",
 ]
@@ -1666,7 +1666,7 @@ dependencies = [
 [[package]]
 name = "vba-vm"
 version = "0.1.0"
-source = "git+https://github.com/orbylis/tiny-vba.git?rev=5c25becc009752f999d5d8e4a077198ff57fbda1#5c25becc009752f999d5d8e4a077198ff57fbda1"
+source = "git+https://github.com/orbylis/tiny-vba.git?rev=5fc665c02fc10ab28c017e4c258d395e2ec09c30#5fc665c02fc10ab28c017e4c258d395e2ec09c30"
 dependencies = [
  "vba-diagnostics",
  "vba-foreign",

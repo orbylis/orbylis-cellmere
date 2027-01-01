@@ -28,13 +28,13 @@ panic = "unwind"
 
 # GridCraft names tiny-vba by a tag on its author's repository; build our pinned copy instead.
 [patch."https://github.com/matt123p/tiny-vba.git"]
-vba-compiler = { git = "https://github.com/orbylis/tiny-vba.git", rev = "5c25becc009752f999d5d8e4a077198ff57fbda1" }
-vba-diagnostics = { git = "https://github.com/orbylis/tiny-vba.git", rev = "5c25becc009752f999d5d8e4a077198ff57fbda1" }
-vba-syntax = { git = "https://github.com/orbylis/tiny-vba.git", rev = "5c25becc009752f999d5d8e4a077198ff57fbda1" }
-vba-vm = { git = "https://github.com/orbylis/tiny-vba.git", rev = "5c25becc009752f999d5d8e4a077198ff57fbda1" }
-vba-ir = { git = "https://github.com/orbylis/tiny-vba.git", rev = "5c25becc009752f999d5d8e4a077198ff57fbda1" }
-vba-foreign = { git = "https://github.com/orbylis/tiny-vba.git", rev = "5c25becc009752f999d5d8e4a077198ff57fbda1" }
-vba-ide = { git = "https://github.com/orbylis/tiny-vba.git", rev = "5c25becc009752f999d5d8e4a077198ff57fbda1" }
-vba-project = { git = "https://github.com/orbylis/tiny-vba.git", rev = "5c25becc009752f999d5d8e4a077198ff57fbda1" }
-vba-values = { git = "https://github.com/orbylis/tiny-vba.git", rev = "5c25becc009752f999d5d8e4a077198ff57fbda1" }
-vba-runtime = { git = "https://github.com/orbylis/tiny-vba.git", rev = "5c25becc009752f999d5d8e4a077198ff57fbda1" }
+vba-compiler = { git = "https://github.com/orbylis/tiny-vba.git", rev = "5fc665c02fc10ab28c017e4c258d395e2ec09c30" }
+vba-diagnostics = { git = "https://github.com/orbylis/tiny-vba.git", rev = "5fc665c02fc10ab28c017e4c258d395e2ec09c30" }
+vba-syntax = { git = "https://github.com/orbylis/tiny-vba.git", rev = "5fc665c02fc10ab28c017e4c258d395e2ec09c30" }
+vba-vm = { git = "https://github.com/orbylis/tiny-vba.git", rev = "5fc665c02fc10ab28c017e4c258d395e2ec09c30" }
+vba-ir = { git = "https://github.com/orbylis/tiny-vba.git", rev = "5fc665c02fc10ab28c017e4c258d395e2ec09c30" }
+vba-foreign = { git = "https://github.com/orbylis/tiny-vba.git", rev = "5fc665c02fc10ab28c017e4c258d395e2ec09c30" }
+vba-ide = { git = "https://github.com/orbylis/tiny-vba.git", rev = "5fc665c02fc10ab28c017e4c258d395e2ec09c30" }
+vba-project = { git = "https://github.com/orbylis/tiny-vba.git", rev = "5fc665c02fc10ab28c017e4c258d395e2ec09c30" }
+vba-values = { git = "https://github.com/orbylis/tiny-vba.git", rev = "5fc665c02fc10ab28c017e4c258d395e2ec09c30" }
+vba-runtime = { git = "https://github.com/orbylis/tiny-vba.git", rev = "5fc665c02fc10ab28c017e4c258d395e2ec09c30" }

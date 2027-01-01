@@ -14,7 +14,7 @@ The ArtCraft and GridCraft names and logos are not used by Cellmere.
 ## tiny-vba (matt123p/tiny-vba)
 
 VBA interpreter. **MIT OR Apache-2.0**. Licence texts are in `third-party/tiny-vba/`. We keep a copy at
-[orbylis/tiny-vba](https://github.com/orbylis/tiny-vba), branch `orbylis`: `v0.0.3` plus `Do` loops, `While`,
+[orbylis/tiny-vba](https://github.com/orbylis/tiny-vba), branch `orbylis`: `v0.0.4` plus `Do` loops, `While`,
 `Select Case`, `Public` variables across modules and a fix for running macros after an event. Pinned in `engine/Cargo.toml`.
 
 ## Bumping
